@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <title>Дело №017 — Последнее письмо</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark">017</span><span>АРХИВ <b>ШКОЛЫ</b></span></a>
+    <div class="top-status"><span class="status-dot"></span> ДЕЛО ОТКРЫТО</div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-kicker">АРХИВНОЕ ДЕЛО / №017 / 2026</div>
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">ШКОЛЬНОЕ РАССЛЕДОВАНИЕ</p>
+          <h1>Последнее<br><em>письмо</em></h1>
+          <p class="hero-copy">Оригинал письма исчез из школьного архива за день до открытия выставки. Четыре человека. Несколько противоречивых показаний. Десять заданий. Ваша задача — восстановить события.</p>
+          <a class="primary-btn" href="#investigation">Открыть материалы <span>↘</span></a>
+        </div>
+        <aside class="case-card">
+          <div class="stamp">СЕКРЕТНО</div>
+          <div class="case-card-top">КАРТОЧКА ДЕЛА</div>
+          <div class="case-number">№017</div>
+          <div class="case-row"><span>Статус</span><b>В РАБОТЕ</b></div>
+          <div class="case-row"><span>Материал</span><b>Исчезнувшее письмо</b></div>
+          <div class="case-row"><span>Подозреваемые</span><b>04 человека</b></div>
+          <div class="case-row"><span>Задания</span><b>10 этапов</b></div>
+          <div class="case-footer">НЕ ИЩИТЕ АВТОРА. ИЩИТЕ ПРОДОЛЖЕНИЕ.</div>
+        </aside>
+      </div>
+      <div class="hero-bottom"><span>ДОКУМЕНТЫ / ПОКАЗАНИЯ / УЛИКИ</span><span>ШКОЛЬНЫЙ АРХИВ · 2026</span></div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div class="section-label">01 / ВВЕДЕНИЕ</div>
+      <div>
+        <h2>В архиве<br>что-то произошло.</h2>
+        <p>При подготовке выставки, посвящённой истории школы, сотрудники обнаружили старое письмо. Оно было написано примерно десять лет назад одним из бывших учеников. За день до открытия выставки оригинал исчез.</p>
+        <p>На месте письма остались пустая папка, архивные записи, фотография, копия переписки и записка с непонятным шифром. Не делайте выводов по одной улике: каждая деталь может оказаться важной.</p>
+      </div>
+    </section>
+
+    <section class="suspects section-wrap">
+      <div class="section-label">02 / ФИГУРАНТЫ</div>
+      <div class="suspect-grid">
+        <article class="suspect"><span class="suspect-no">01</span><h3>Елена Сергеевна</h3><p class="role">АРХИВАРИУС</p><p>Отвечала за хранение документов. Имела доступ к архивным шкафам и журналу выдачи.</p></article>
+        <article class="suspect"><span class="suspect-no">02</span><h3>Максим Андреевич</h3><p class="role">ОРГАНИЗАТОР ВЫСТАВКИ</p><p>Хотел включить письмо в экспозицию. Считал, что оно может заинтересовать посетителей.</p></article>
+        <article class="suspect"><span class="suspect-no">03</span><h3>Артём</h3><p class="role">ФОТОГРАФ</p><p>Фотографировал документы для выставки. Последним из посторонних видел письмо на рабочем столе.</p></article>
+        <article class="suspect"><span class="suspect-no">04</span><h3>Кирилл</h3><p class="role">ВОЛОНТЁР</p><p>Переносил материалы из архива в выставочный зал. Работал с синей папкой.</p></article>
+      </div>
+    </section>
+
+    <section id="investigation" class="investigation">
+      <div class="section-wrap">
+        <div class="section-label">03 / ХОД РАССЛЕДОВАНИЯ</div>
+        <div class="investigation-heading">
+          <div><h2>Материалы<br><em>дела №017</em></h2><p>Изучайте документы по порядку и фиксируйте выводы.</p></div>
+          <div class="progress-box"><span id="progressText">0 ИЗ 10 ЗАДАНИЙ</span><div class="progress-track"><div id="progressBar"></div></div></div>
+        </div>
+        <div class="day-tabs">
+          <button class="day-tab active" data-day="1">ДЕНЬ ПЕРВЫЙ <small>Задания 01–05</small></button>
+          <button class="day-tab" data-day="2" id="day2Tab">ДЕНЬ ВТОРОЙ <small>Задания 06–10</small><span class="lock-label" id="lockLabel">ЗАКРЫТО</span></button>
+        </div>
+        <div id="dayNotice" class="notice"></div>
+        <div id="taskList" class="task-list"></div>
+      </div>
+    </section>
+
+    <section class="closing section-wrap">
+      <div class="section-label">04 / ПРАВИЛА</div>
+      <div><h2>Работайте<br><em>с доказательствами.</em></h2>
+      <ul class="rules"><li>Читайте документы внимательно.</li><li>Отделяйте подтверждённые факты от предположений.</li><li>Обосновывайте ответы ссылками на материалы.</li><li>Ответы отправляйте через анонимный бот MAX.</li></ul></div>
+    </section>
+  </main>
+
+  <footer><span>АРХИВ ШКОЛЫ · ДЕЛО №017</span><span>НЕ ИЩИТЕ АВТОРА. ИЩИТЕ ПРОДОЛЖЕНИЕ.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
